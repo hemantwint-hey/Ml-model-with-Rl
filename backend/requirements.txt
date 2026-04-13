@@ -1,0 +1,9 @@
+flask
+flask-cors
+numpy
+faiss-cpu
+sentence-transformers
+google-generativeai
+qdrant-client
+
+#api_key="AIzaSyBC3n4l2Ds3XusUcUZW8xTFEFWOiXFYyBY")
